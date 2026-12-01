@@ -307,10 +307,10 @@ print(out)
 #> # A tibble: 4 × 36
 #>   sample    tumor_type purity purity_map eta_map chr     from     to gene  ref  
 #>   <chr>     <chr>       <dbl>      <dbl>   <dbl> <chr>  <dbl>  <dbl> <chr> <chr>
-#> 1 P-0002081 LUAD          0.6      0.645    190. chr12 2.54e7 2.54e7 KRAS  C    
-#> 2 P-0002081 LUAD          0.6      0.645    190. chr17 7.58e6 7.58e6 TP53  G    
-#> 3 P-0002081 LUAD          0.6      0.645    190. chr19 1.22e6 1.22e6 STK11 C    
-#> 4 P-0002081 LUAD          0.6      0.645    190. chr19 1.11e7 1.11e7 SMAR… -    
+#> 1 P-0002081 LUAD          0.6      0.572    162. chr12 2.54e7 2.54e7 KRAS  C    
+#> 2 P-0002081 LUAD          0.6      0.572    162. chr17 7.58e6 7.58e6 TP53  G    
+#> 3 P-0002081 LUAD          0.6      0.572    162. chr19 1.22e6 1.22e6 STK11 C    
+#> 4 P-0002081 LUAD          0.6      0.572    162. chr19 1.11e7 1.11e7 SMAR… -    
 #> # ℹ 26 more variables: alt <chr>, NV <int>, DP <int>, VAF <dbl>, map_k <int>,
 #> #   map_m <int>, gene_role <chr>, OS_MONTHS <dbl>, OS_STATUS <dbl>,
 #> #   SAMPLE_TYPE <chr>, MET_COUNT <dbl>, METASTATIC_SITE <chr>,
