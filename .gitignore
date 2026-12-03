@@ -12,3 +12,7 @@ inst/cmdstan/*
 # RStudio / OS files
 *.Rproj
 .DS_Store
+.ci-library/
+.ci-stan/
+_ci-check/
+_site/

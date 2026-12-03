@@ -1,10 +1,9 @@
-url: caravagnalab.github.io/INCOMMON
+url: https://caravagnalab.github.io/INCOMMON/
 template:
   bootstrap: 5
-
 reference:
 - title: Available data
-  desc:  Datasets included in the package.
+  desc: Datasets included in the package.
   contents:
   - MSK_genomic_data
   - MSK_clinical_data
@@ -12,16 +11,14 @@ reference:
   - priors_eta
   - cancer_gene_census
   - MSK_PAAD_output
-
 - title: INCOMMON classification
-  desc:  Main functions to classify mutations
+  desc: Main functions to classify mutations
   contents:
   - compute_eta_prior
   - priors_k_m
   - subset_sample
   - init
   - classify
-
 - title: Visualisation
   desc: Functions to plot INCOMMON classification results
   contents:
@@ -39,30 +36,76 @@ reference:
   - plot_prior_k_m
   - plot_purity_check
   - plot_report
-
 - title: Getter Functions
-  desc:  Functions to extract model information
+  desc: Functions to extract model information
   contents:
   - parameters
   - show_FAM
   - posterior_k_m
-
 - title: INCOMMON Model
   desc: Functions to compute model likelihood and posterior distributions
   contents:
   - mutant_dosage_classification
   - compute_expectations
-
 - title: Survival analysis with INCOMMON classes
   desc: Functions to perform survival analysis with patient stratification based on INCOMMON classes
   contents:
   - kaplan_meier_fit
   - cox_fit
   - plot_survival_analysis
-
 - title: Metastatic pattern analysis with INCOMMON classes
   desc: Functions to perform metastatic propensity and tropism analysis with INCOMMON interpreted tumor genomes
   contents:
   - met_propensity
   - met_tropism
+destination: docs
+footer:
+  structure:
+    left:
+    - lab_credit
+    right:
+    - built_with
+  components:
+    lab_credit: Developed by [Cancer Data Science Laboratory](https://www.caravagnalab.org/).
+home:
+  sidebar:
+    structure:
+    - lab_support
+    - links
+    - license
+    - citation
+    - authors
+    - lab_status
+    components:
+      lab_support:
+        title: Help & Support
+        text: '[![Help & Support](https://img.shields.io/badge/Help_%26_Support-Issues-155a76)](https://github.com/caravagnalab/INCOMMON/issues)'
+      lab_status:
+        title: Development status
+        text: '[![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 
+
+          [![pkgdown](https://github.com/caravagnalab/INCOMMON/actions/workflows/pkgdown.yaml/badge.svg?branch=main)](https://github.com/caravagnalab/INCOMMON/actions/workflows/pkgdown.yaml)
+
+
+          [![R CMD check](https://github.com/caravagnalab/INCOMMON/actions/workflows/R-CMD-check.yaml/badge.svg?branch=main)](https://github.com/caravagnalab/INCOMMON/actions/workflows/R-CMD-check.yaml)'
+navbar:
+  structure:
+    left:
+    - intro
+    - reference
+    - articles
+    - news
+  components:
+    intro:
+      text: Get Started
+      href: articles/INCOMMON.html
+    news:
+      text: Changelog
+      href: news/index.html
+authors:
+  sidebar:
+    roles:
+    - aut
+    - cre
+    - ctb
