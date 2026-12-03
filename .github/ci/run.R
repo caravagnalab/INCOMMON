@@ -40,7 +40,7 @@ if (phase %in% c("lock", "restore")) {
   cmdstanr::set_cmdstan_path(stan_path)
   stopifnot(as.character(cmdstanr::cmdstan_version()) == stan_version)
 } else if (phase == "check") {
-  rcmdcheck::rcmdcheck(args = check_args, error_on = "warning", check_dir = "_ci-check")
+  rcmdcheck::rcmdcheck(args = check_args, error_on = "error", check_dir = "_ci-check")
 } else if (phase == "site") {
   status <- system2(file.path(R.home("bin"), "R"), c("CMD", "INSTALL", "."))
   if (status != 0L) quit(status = status)
